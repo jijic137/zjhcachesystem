@@ -113,7 +113,22 @@ public:
         node->set_prev(NodeType::WeakPtr{});
         node->set_next(nullptr);
     }
+
+    static void insert_to_tail(NodePtr node,NodePtr tail)
+    {
+        if(!node || !tail) return;
+        auto tail_prev = tail->prev().lock();
+        if(tail_prev){
+            tail_prev->set_next(node);
+        }
+
+        node->set_prev(tail_prev);
+        node->set_next(tail);
+
+        tail->set_prev(node);
+
+    }
 };
 
 
-}
+} //namespace Jcache
