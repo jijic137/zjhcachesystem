@@ -1,0 +1,3 @@
+/home/he_zoom/zjhcachesystem/build/CMakeFiles/jcache_demo.dir
+/home/he_zoom/zjhcachesystem/build/CMakeFiles/edit_cache.dir
+/home/he_zoom/zjhcachesystem/build/CMakeFiles/rebuild_cache.dir
